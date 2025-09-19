@@ -167,4 +167,4 @@ const ChatAndCommentApp = () => {
   const renderComment = ({ item }) => (
     <View style={styles.commentCard}>
       <View style={styles.commentHeader}>
-        <Text styl
+        <Text style/>
